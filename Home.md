@@ -16,6 +16,13 @@ my tasks are to:
 
 * Finally i must make a game with a working main menu and ingame menu with features that are polished and ready with no bugs or problems and must have a engaging game loop and must allow to exit the game whilst playing and start at the start and end screen. and make sure the post mortem dives deep into all the project and reflect on every stage of the process. 
 
+My research for the metroidvania genre and the development of my project:
+
+the target audience for my game are fans of platformers and 2D games the age range for this style of game will resonate with the ages of people between the ages of 30 to 20 due to the players in the later years having their first games being in 2D and the familiarity of the gameplay will resonate with that age group better ages younger than 30 will have experience in games as a whole and will be drawn in by the platforming aspect of the game as this style of game can be for anyone but its directed towards the main audience of people who have either grown up with this style of game or have grown up with platformer games. 
+
+asset list:
+ 
+
 first line of progress that has been made was the making of my main menu i used past references for the code for a new main menu that takes the player into the game as well as quitting the game it also has settings for volume and brightness the key binds settings is too complex for the time being and i will have premade buttons for the players to see in the settings. 
 
 i have also made the code for a jump delay and the code for that is currently being tested and i will continue to work on that and update if the jump code needs fixing or changes.       
@@ -169,3 +176,4 @@ public class playermovement : MonoBehaviour
 
 ```
 this allows the player to jump and allows the player to unlock a dash upgrade i have also added a delay to make sure player movement feels smooth and responsive it also includes a ground check in order to prevent the player from flying by repetitive pressing the jump button. 
+
