@@ -205,8 +205,32 @@ public class playermovement : MonoBehaviour
 }
 
 ```
-this allows the player to jump and allows the player to unlock a dash upgrade i have also added a delay to make sure player movement feels smooth and responsive it also includes a ground check in order to prevent the player from flying by repetitive pressing the jump button. 
+this allows the player to jump and allows the player to unlock a dash upgrade that can go in both directions as well as have a smooth dashing transition.  I have also added a delay to make sure player movement feels smooth and responsive it also includes a ground check in order to prevent the player from flying by repetitive pressing the jump button. 
 
+```cs
+public class DashUnlock : AbilityUnlock
+{
+    public void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.gameObject.GetComponent<playermovement>())
+        {
+            collision.gameObject.GetComponent<playermovement>().DashUnlocked = true;
+            Destroy(gameObject);
+        }
+    }
+}
+```
+this code above allows the ability to make the dash a findable upgrade for the player so that the player will have to find and unlock it in order to progress the platorming past the initial upgrade.
+
+```cs
+public class AbilityUnlock : MonoBehaviour
+{
+    public string abilityName;
+    public string abilitydescription;
+}
+
+```
+this is the code that allows the description and name of the ability.
 post mortem:
 
 
