@@ -19,3 +19,152 @@ my tasks are to:
 first line of progress that has been made was the making of my main menu i used past references for the code for a new main menu that takes the player into the game as well as quitting the game it also has settings for volume and brightness the key binds settings is too complex for the time being and i will have premade buttons for the players to see in the settings. 
 
 i have also made the code for a jump delay and the code for that is currently being tested and i will continue to work on that and update if the jump code needs fixing or changes.       
+
+```cs
+public class playermovement : MonoBehaviour
+{
+    public float movespeed;
+    public float jumpforce;
+    public bool isHoldingJump;
+    public bool isJumpHeld;
+    public bool isGrounded;
+    public bool canJumpAgain;
+
+    [SerializeField] private Transform foot;
+    [SerializeField] private Transform jump;
+    [SerializeField] private LayerMask groundMask;
+    [SerializeField] private TrailRenderer tr;
+
+    private Rigidbody2D rigidBody;
+    private Vector2 move;
+
+    public bool isDead;
+
+    public Vector2 MoveAmount;
+
+    [Header("Dashing")]
+    public bool DashUnlocked;
+    private bool isDashing;
+    public float dashpower = 50f;
+    public bool canDash;
+
+    private void Update()
+    {
+
+    }
+
+    public void Awake()
+    {
+        rigidBody = this.GetComponent<Rigidbody2D>();
+        canJumpAgain = true;
+    }
+
+    public void Move(InputAction.CallbackContext context)
+    {
+       MoveAmount = context.ReadValue<Vector2>();
+    }
+    public void Jump(InputAction.CallbackContext context)
+    {
+        if (context.started)
+        {
+            isHoldingJump = true;
+            Debug.Log("Press has started");
+        }
+        if (context.performed)
+        {
+            isHoldingJump = false;
+            Debug.Log("Held for longer");
+        }
+        isJumpHeld = context.ReadValue<float>() > 0;
+
+    
+
+    }
+
+    void JumpCondition()
+    {
+        bool isOnGround = IsGrounded(3.3f);
+
+        if (isJumpHeld)
+        {
+            if (isOnGround)
+            {
+                if (canJumpAgain)
+                {
+                    rigidBody.AddForce(new Vector2(0, jumpforce), ForceMode2D.Impulse);
+                    canJumpAgain = false;
+                    StartCoroutine(DelayedJump());
+                }
+                else if (isHoldingJump)
+                {
+                    rigidBody.AddForce(new Vector2(0, jumpforce));
+                }
+            }
+        }
+    }
+
+    private void FixedUpdate()
+    {
+        JumpCondition();
+
+        if (!isDead)
+        {
+            Walking(); 
+        }
+    }
+
+    public void Walking()
+    {
+        rigidBody.linearVelocity = new Vector2(MoveAmount.x * movespeed, rigidBody.linearVelocity.y);
+    }
+
+    public bool IsGrounded(float Distance)
+    {
+        RaycastHit2D hit;
+
+        hit =  Physics2D.Raycast(this.transform.position, Vector2.down, Distance, groundMask);
+        Debug.DrawRay(this.transform.position, Vector2.down * Distance, Color.red);
+
+        return hit;
+    }
+   
+    public void ReturnToStable()
+    {
+
+    }
+
+
+    public void Dash(InputAction.CallbackContext context)
+    {
+        if (DashUnlocked)
+        {
+            if (context.started)
+            {
+                if (canDash)
+                {
+                    Debug.Log("Player can dash");
+                    //rigidBody.AddForce(new Vector2(dashpower, 0), ForceMode2D.Impulse);
+                    rigidBody.AddForceAtPosition(new Vector2(dashpower, 0), transform.right, ForceMode2D.Impulse);
+                    canDash = false;
+                    StartCoroutine(DashDelay());
+                }
+                
+            }
+        }
+    }
+    
+    IEnumerator DashDelay()
+    {
+        yield return new WaitForSeconds(1f);
+        canDash = true;
+    }
+
+
+    IEnumerator DelayedJump()
+    {
+        yield return new WaitForSeconds(.15f);
+        canJumpAgain = true;
+    }
+}
+
+```
