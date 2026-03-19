@@ -18,10 +18,22 @@ my tasks are to:
 
 My research for the metroidvania genre and the development of my project:
 
+target audience:
+
 the target audience for my game are fans of platformers and 2D games the age range for this style of game will resonate with the ages of people between the ages of 30 to 20 due to the players in the later years having their first games being in 2D and the familiarity of the gameplay will resonate with that age group better ages younger than 30 will have experience in games as a whole and will be drawn in by the platforming aspect of the game as this style of game can be for anyone but its directed towards the main audience of people who have either grown up with this style of game or have grown up with platformer games. 
 
 asset list:
+the player 
+spikes 
+power up orb 
+the platforms 
+the end flag 
+starting flag 
  
+timeline:
+
+8 weeks of development time are divided in order to complete my games development into a finished state i spent around 2 weeks per stages of development 2 weeks of research of the genre and its audience, mechanics and art style as well as their unique selling point. 
+  
 
 first line of progress that has been made was the making of my main menu i used past references for the code for a new main menu that takes the player into the game as well as quitting the game it also has settings for volume and brightness the key binds settings is too complex for the time being and i will have premade buttons for the players to see in the settings. 
 
@@ -122,7 +134,22 @@ public class playermovement : MonoBehaviour
 
     public void Walking()
     {
-        rigidBody.linearVelocity = new Vector2(MoveAmount.x * movespeed, rigidBody.linearVelocity.y);
+                if (!isDashing)
+        {
+            rigidBody.linearVelocity = new Vector2(MoveAmount.x * movespeed, rigidBody.linearVelocity.y);
+        }
+        else if (isDashing)
+        {
+            if(MoveAmount.x >= 0)
+            {
+                rigidBody.linearVelocity = new Vector2(MoveAmount.x * movespeed + dashpower, rigidBody.linearVelocity.y);
+            }
+            else if (MoveAmount.x < 0)
+            {
+                rigidBody.linearVelocity = new Vector2(MoveAmount.x * movespeed + -dashpower, rigidBody.linearVelocity.y);
+            }
+            StartCoroutine(currentlyDashing());
+        }
     }
 
     public bool IsGrounded(float Distance)
@@ -143,15 +170,13 @@ public class playermovement : MonoBehaviour
 
     public void Dash(InputAction.CallbackContext context)
     {
-        if (DashUnlocked)
+      if (DashUnlocked)
         {
             if (context.started)
             {
                 if (canDash)
                 {
-                    Debug.Log("Player can dash");
-                    //rigidBody.AddForce(new Vector2(dashpower, 0), ForceMode2D.Impulse);
-                    rigidBody.AddForceAtPosition(new Vector2(dashpower, 0), transform.right, ForceMode2D.Impulse);
+                    isDashing = true;
                     canDash = false;
                     StartCoroutine(DashDelay());
                 }
@@ -172,8 +197,16 @@ public class playermovement : MonoBehaviour
         yield return new WaitForSeconds(.15f);
         canJumpAgain = true;
     }
+
+        IEnumerator currentlyDashing()
+    {
+        yield return new WaitForSeconds(.5f);
+        isDashing = false;
 }
 
 ```
 this allows the player to jump and allows the player to unlock a dash upgrade i have also added a delay to make sure player movement feels smooth and responsive it also includes a ground check in order to prevent the player from flying by repetitive pressing the jump button. 
+
+post mortem:
+
 
