@@ -168,3 +168,4 @@ public class playermovement : MonoBehaviour
 }
 
 ```
+this allows the player to jump and allows the player to unlock a dash upgrade i have also added a delay to make sure player movement feels smooth and responsive it also includes a ground check in order to prevent the player from flying by repetitive pressing the jump button. 
