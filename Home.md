@@ -16,6 +16,12 @@ my tasks are to:
 
 * Finally i must make a game with a working main menu and ingame menu with features that are polished and ready with no bugs or problems and must have a engaging game loop and must allow to exit the game whilst playing and start at the start and end screen. and make sure the post mortem dives deep into all the project and reflect on every stage of the process. 
 
+my research for a metroidvania game to use for a reference and example is castlevania:
+
+the target audience for the castlevania series was aimed at ages 16 and over video games when they were in the early stages of development due to the tech at the time being very limited to what you could make and how you would need a retro console or a computer this was one of the 2 reasons why the age group was higher for a 2D game the theme of the game is about vampires and has violence so the rating for the game was for those who were old enough to play it.
+
+the art style for castlevania was 2D pixel style this was due to the era it was made in the restrictions of the technology they had when making this game was mainly due to the computers could only make so much and 2D games is where it all started and was one of the first styles of making games. The types of colours the game used for its colour pallete included blacks reds whites and blues and yellows all very basic prime colours but these were an artistic choice as the game was based in a medieval castle 
+
 My research for the metroidvania genre and the development of my project:
 
 target audience:
@@ -29,12 +35,14 @@ power up orb
 the platforms 
 the end flag 
 starting flag 
+the main menu buttons 
+canvas 
+the enemies
  
 timeline:
 
-8 weeks of development time are divided in order to complete my games development into a finished state i spent around 2 weeks per stages of development 2 weeks of research of the genre and its audience, mechanics and art style as well as their unique selling point. 
+8 weeks of development time are divided in order to complete my games development into a finished state i spent around 2 weeks per stages of development 2 weeks of research of the genre and its audience, mechanics and art style as well as their unique selling point. 2 more weeks of creating my concepts and planning the game mechanics and gameplay. the last 4 weeks will include the development of the game and the notation of the progress and errors made during the process and on the 4th week of development there will be a testing day in order to see if the game has any bugs or problems and to get some feedback from testers and peers. 
   
-
 first line of progress that has been made was the making of my main menu i used past references for the code for a new main menu that takes the player into the game as well as quitting the game it also has settings for volume and brightness the key binds settings is too complex for the time being and i will have premade buttons for the players to see in the settings. 
 
 i have also made the code for a jump delay and the code for that is currently being tested and i will continue to work on that and update if the jump code needs fixing or changes.       
@@ -231,6 +239,7 @@ public class AbilityUnlock : MonoBehaviour
 
 ```
 this is the code that allows the description and name of the ability.
+
 post mortem:
 
 
