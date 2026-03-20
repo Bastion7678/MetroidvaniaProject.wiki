@@ -58,11 +58,11 @@ asset list:
  
 timeline:
 
-8 weeks of development time are divided in order to complete my games development into a finished state i spent around 2 weeks per stages of development 2 weeks of research of the genre and its audience, mechanics and art style as well as their unique selling point. 2 more weeks of creating my concepts and planning the game mechanics and gameplay. the last 4 weeks will include the development of the game and the notation of the progress and errors made during the process and on the 4th week of development there will be a testing day in order to see if the game has any bugs or problems and to get some feedback from testers and peers. 
+8 weeks of development time are divided in order to complete my games development into a finished state i spent around 2 weeks per stages of development 2 weeks of research of the genre and its audience, mechanics and art style as well as their unique selling point. 2 more weeks of creating my concepts and planning the game mechanics and gameplay. the last 4 weeks will include the development of the game and the notation of the progress and errors made during the process and on the 4th week of development there will be a testing day in order to see if the game has any bugs or problems and to get some feedback from testers and peers. by the end of this timeline the game will be released as it is to be played.
   
-first line of progress that has been made was the making of my main menu i used past references for the code for a new main menu that takes the player into the game as well as quitting the game it also has settings for volume and brightness the key binds settings is too complex for the time being and i will have premade buttons for the players to see in the settings. 
+first line of progress that has been made was the making of my main menu i used past references for the code for a new main menu that takes the player into the game as well as quitting the game it also has settings for volume and brightness the key binds settings is too complex for the time being and i will have premade buttons for the players to see in the settings. i have also made the code for a jump delay and the code for that is currently being tested and i will continue to work on that and update if the jump code needs fixing or changes. 
 
-i have also made the code for a jump delay and the code for that is currently being tested and i will continue to work on that and update if the jump code needs fixing or changes. 
+the main theme for the game is bone cave which is shown by the dark colours i have used for the walls in the image below i have used the design choice for this reason because the game is meant to be set in a dark cave with an explorer who is trying to platform his way out of the cave. The way i have referenced the games i have used as examples for this game are the design choices in colour pallete and the cave theme as castlevania has cave sections in the game and hollow knight is set in a cave kingdom. i have also included a dash which can also be seen in hollow knight. 
 
 <img width="852" height="532" alt="image" src="https://github.com/user-attachments/assets/2ab689c1-94fa-4b48-99d2-2980d0000b5f" />
       
@@ -242,7 +242,7 @@ public class playermovement : MonoBehaviour
 
 
 ```
-this allows the player to jump and allows the player to unlock a dash upgrade that can go in both directions as well as have a smooth dashing transition.  I have also added a delay to make sure player movement feels smooth and responsive it also includes a ground check in order to prevent the player from flying by repetitive pressing the jump button. 
+this allows the player to jump and allows the player to unlock a dash upgrade that can go in both directions as well as have a smooth dashing transition.  I have also added a delay to make sure player movement feels smooth and responsive it also includes a ground check in order to prevent the player from flying by repetitive pressing the jump button. this whole script contains ground checks and delays as well as the games main mechanics as well as the players death condition the jump also has the ability to do short jumps or long jumps depending on if the jump button is held. 
 
 ```cs
 public class DashUnlock : AbilityUnlock
@@ -257,7 +257,7 @@ public class DashUnlock : AbilityUnlock
     }
 }
 ```
-this code above allows the ability to make the dash a findable upgrade for the player so that the player will have to find and unlock it in order to progress the platorming past the initial upgrade.
+this code above allows the ability to make the dash a findable upgrade for the player so that the player will have to find and unlock it in order to progress the platorming past the initial upgrade. this will push the player in the direction they are going in order to avoid and platform in the cave it will be a key mechanic in order to finish the game.
 
 ```cs
 public class AbilityUnlock : MonoBehaviour
@@ -267,7 +267,7 @@ public class AbilityUnlock : MonoBehaviour
 }
 
 ```
-this is the code that allows the description and name of the ability.
+this is the code that allows the description and name of the ability which will give details of what the power up is as there will be potentially more abilites as well as tell the player what this power up is for which is to clear gaps in the cave and reach the desired area in the cave. 
 
 ```cs
 public class spikes : MonoBehaviour
@@ -287,7 +287,7 @@ public class spikes : MonoBehaviour
 }
 
 ```
-
+this code is for the obstacles which are the spikes in the cave when the player hits them it will kill them and take them back to where they last where on the play field which allows for smoother gameplay but be careful you're not allowed to die too many times or game over this is shown clearly when taking damage the player will flash red and teleport back to the last location before death. 
 ```cs
 public class playerhealth : MonoBehaviour
 {
@@ -329,6 +329,7 @@ public class playerhealth : MonoBehaviour
     }
 }
 ```
+this code sets the players health in order for the player to be able to die it also is the main code that makes the player red when taking damage i have also included the leave game code which allows the player to be able to exit the game using the esc key this code also has the respawn code that allows the player to respawn after death as we dont want to stay dead.
 
 ```cs
 public class evilNpcMechanics : MonoBehaviour
@@ -351,6 +352,7 @@ public class evilNpcMechanics : MonoBehaviour
     }
 }
 ```
+this code is for the enemies in the game it shows the code for the npc that make it move back and forth it also can damage the player and send them back to the beginning of the game the npc will constantly go back and forth which means the player will have to avoid the npc as best as they can with the mechanics given.  
 
 ```cs
 public class FinalCheckpont : MonoBehaviour
@@ -382,5 +384,11 @@ public class MainMenu : MonoBehaviour
 ```
 
 post mortem:
+
+during the development of my game i have had many errors and problems that have been resolved and i have learnt a lot from them the play area i have created was simple and easy but the mechanics gave me trouble which then motivated me to solve them and get them working which is very rewarding. The main problems i had while coding was the setting of the dash as well as the npc and spikes at first the dash wasn't working as it wouldn't allow me to dash in any direction due to the code being incorrect and me not have the correct conditions for it to push me in any direction at first i got a dash in but it wouldn't go left or right it acted like a jump and this was a problem that wasn't fixed easy. after hours of trying to fix the code i had some help in order to fix the dash so it could dash in any direction i wanted which was left or right this was something that took a while to fix due to my lack of code knowledge.
+
+The second issue i had during the process of making my game was the enemies and spikes the enemies i had to have a script that allowed it to move on a set distance and then go back which needed to repeat as this wasn't a huge issue it was solved very quickly i also had to set its damage on contact to kill the player which would send the player back all the way to the beginning at the respawn point. the third problem was the spikes the spikes themselves just needed a 2d collider and the code i wrote in the script for the spikes include player damage that sends the player back to where they were last before hitting the spikes this wasn't hard to code but i still acknowledge that i struggled to prevent these problems in the future i will have the code references and details in my github in order to help me with future issues. the fourth piece of code i had was the power up that allowed the player to dash the code for this was in the players movement and has a seperate code that unlocked that ability for the player when they interacted with the yellow orb that granted the dash ability. 
+
+furthermore during this project i have learnt about coding as a whole and i'm still learning code as best as i can and in order to get better and avoid future issues i can always look back at my work or ask for peers opinions for help this will further my learning of code as having help from other helps me to learn from them.    
 
 
