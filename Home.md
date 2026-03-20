@@ -35,7 +35,10 @@ the target audience for hollow knight ages 16 and 30 due to the difficulty of th
 
 the unique selling point of hollow knight is its power ups the dash, the soul burst and the downward slam as well as the dream needle these can be used in combat and not just for exploring new areas the power ups can also get you to secret bosses which is what sells hollow knight it prides itself in the art and boss designs as well as the unique exploration you can also obtain currency to shop in different towns throughout the game.
 
-the art style for hollow knight is a hand drawn gothic art style this is because the developers used sketches of the characters and hand drew the animations for the game the theme of gothic is also apparent with the dark tones around the games environment 
+the art style for hollow knight is a hand drawn gothic art style this is because the developers used sketches of the characters and hand drew the animations for the game the theme of gothic is also apparent with the dark tones around the games environment the game plays with the colour palette of dark blues and blacks then uses white in some areas of the game to symbolise the royal family that is in the game further showing the divide the kingdom has in the story. 
+
+<img width="1200" height="555" alt="image" src="https://github.com/user-attachments/assets/dadab8f2-96fb-4449-bf96-1c7de2aed012" />
+
 
 My research for the metroidvania genre and the development of my project:
 
