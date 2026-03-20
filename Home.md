@@ -84,10 +84,8 @@ public class playermovement : MonoBehaviour
     public float dashpower = 50f;
     public bool canDash;
 
-    private void Update()
-    {
+    public Vector2 lastSavelocation;
 
-    }
 
     public void Awake()
     {
@@ -151,19 +149,21 @@ public class playermovement : MonoBehaviour
 
     public void Walking()
     {
-                if (!isDashing)
+        if (!isDashing)
         {
-            rigidBody.linearVelocity = new Vector2(movespeed, rigidBody.linearVelocity.y);
+            rigidBody.linearVelocity = new Vector2(MoveAmount.x * movespeed, rigidBody.linearVelocity.y);
         }
         else if (isDashing)
         {
             if(MoveAmount.x >= 0)
             {
-                rigidBody.linearVelocity = new Vector2(movespeed + dashpower, rigidBody.linearVelocity.y);
+                rigidBody.linearVelocity = new Vector2( movespeed + dashpower, rigidBody.linearVelocity.y);
+                Debug.Log("Dashing");
             }
+            
             else if (MoveAmount.x < 0)
             {
-                rigidBody.linearVelocity = new Vector2(movespeed + -dashpower, rigidBody.linearVelocity.y);
+                rigidBody.linearVelocity = new Vector2( movespeed + -dashpower, rigidBody.linearVelocity.y);
             }
             StartCoroutine(currentlyDashing());
         }
@@ -176,6 +176,13 @@ public class playermovement : MonoBehaviour
         hit =  Physics2D.Raycast(this.transform.position, Vector2.down, Distance, groundMask);
         Debug.DrawRay(this.transform.position, Vector2.down * Distance, Color.red);
 
+        if(hit == true)
+        {
+            Debug.Log("Grounded");
+            lastSavelocation = this.transform.position;
+        }
+      
+
         return hit;
     }
    
@@ -187,7 +194,7 @@ public class playermovement : MonoBehaviour
 
     public void Dash(InputAction.CallbackContext context)
     {
-      if (DashUnlocked)
+        if (DashUnlocked)
         {
             if (context.started)
             {
@@ -215,11 +222,13 @@ public class playermovement : MonoBehaviour
         canJumpAgain = true;
     }
 
-        IEnumerator currentlyDashing()
+    IEnumerator currentlyDashing()
     {
         yield return new WaitForSeconds(.5f);
         isDashing = false;
+    }
 }
+
 
 ```
 this allows the player to jump and allows the player to unlock a dash upgrade that can go in both directions as well as have a smooth dashing transition.  I have also added a delay to make sure player movement feels smooth and responsive it also includes a ground check in order to prevent the player from flying by repetitive pressing the jump button. 
@@ -248,6 +257,102 @@ public class AbilityUnlock : MonoBehaviour
 
 ```
 this is the code that allows the description and name of the ability.
+
+```cs
+public class spikes : MonoBehaviour
+{
+    private void OnTriggerEnter2D(Collider2D collision)
+    { 
+        Debug.Log("Spike has been hit!");
+        if (collision.gameObject.CompareTag("Player"))
+        {
+            Debug.Log("Player has hit the spikes!");
+            collision.transform.position = collision.GetComponent<playermovement>().lastSavelocation;
+
+            collision.GetComponent<playerhealth>().takeDamage(10);
+        }
+    }
+
+}
+
+```
+
+```cs
+public class playerhealth : MonoBehaviour
+{
+    public int health = 10;
+
+    public Vector2 respawnPoint;
+    public void takeDamage(int damage)
+    {
+        health -= damage;
+        if (health <= 0)
+        {
+            // Handle player death (e.g., respawn, game over, etc.)
+            Debug.Log("Player has died.");
+            die();
+        }
+
+
+    }
+
+    public void die()
+    {
+        this.GetComponent<SpriteRenderer>().color = new Color(1, 0, 0, 1);
+
+        StartCoroutine(Death());
+    }
+
+    IEnumerator Death()
+    {
+        yield return new WaitForSeconds(0.5f);
+        this.GetComponent<SpriteRenderer>().color = new Color(1, 1, 1, 1);
+
+        health = 10;
+        this.transform.position = respawnPoint;
+    }
+
+    public void leavegame(InputAction.CallbackContext context)
+    {
+        Application.Quit();
+    }
+}
+```
+
+```cs
+public class evilNpcMechanics : MonoBehaviour
+{
+    [SerializeField]
+    Transform postion1;
+    [SerializeField]
+    Transform postion2;
+    private void Update()
+    {
+        this.transform.position = Vector3.Lerp(postion1.position, postion2.position, (Mathf.Cos(Time.time) + 1) / 2);
+    }
+
+    public void OnCollisionEnter2D(Collision2D collision)
+    {
+        if (collision.gameObject.CompareTag("Player"))
+        {
+            collision.gameObject.GetComponent<playerhealth>().takeDamage(10);
+        }
+    }
+}
+```
+
+```cs
+public class FinalCheckpont : MonoBehaviour
+{
+    public void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.CompareTag("Player"))
+        {
+            SceneManager.LoadScene("Main Menu");
+        }
+    }
+}
+```
 
 post mortem:
 
