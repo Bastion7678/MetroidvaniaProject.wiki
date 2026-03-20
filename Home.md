@@ -44,6 +44,9 @@ starting flag
 the main menu buttons 
 canvas 
 the enemies
+
+<img width="248" height="587" alt="image" src="https://github.com/user-attachments/assets/7fcdcf67-1f37-4d45-9c02-1ef097145c23" />
+
  
 timeline:
 
