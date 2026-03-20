@@ -51,7 +51,10 @@ timeline:
   
 first line of progress that has been made was the making of my main menu i used past references for the code for a new main menu that takes the player into the game as well as quitting the game it also has settings for volume and brightness the key binds settings is too complex for the time being and i will have premade buttons for the players to see in the settings. 
 
-i have also made the code for a jump delay and the code for that is currently being tested and i will continue to work on that and update if the jump code needs fixing or changes.       
+i have also made the code for a jump delay and the code for that is currently being tested and i will continue to work on that and update if the jump code needs fixing or changes. 
+
+<img width="852" height="532" alt="image" src="https://github.com/user-attachments/assets/2ab689c1-94fa-4b48-99d2-2980d0000b5f" />
+      
 
 ```cs
 public class playermovement : MonoBehaviour
