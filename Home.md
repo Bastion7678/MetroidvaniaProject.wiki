@@ -350,6 +350,22 @@ public class FinalCheckpont : MonoBehaviour
 }
 ```
 
+this next section will include my code from my main menu and all the mechanics:
+
+```cs
+public class MainMenu : MonoBehaviour
+{
+    public void PlayGame()
+    {
+        SceneManager.LoadScene(1);
+    }
+    public void exit()
+    {
+        Application.Quit();
+    }
+}
+```
+
 post mortem:
 
 
