@@ -31,6 +31,9 @@ the unique selling point for the castlevania series was the powers you had where
 
 my second game that is part of the metroidvania genre is hollow knight:
 
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/7a1d3933-7870-4eb6-b941-730b8e1ef79e" />
+
+
 the target audience for hollow knight ages 16 and 30 due to the difficulty of the game the games target audience is directed to people who want a challenge it also appeals to those who like the souls like games as this game is full of bosses and challenges that encourage players to try and try again and this is a very small genre of the game space in the industry the market for new games in this genre have to fight with metroid and the castlevania series as well as rain world these all are very known games in this genre of game but the amount of popular games of this genre are very limited so if the game is well designed it has a chance in the market.
 
 the unique selling point of hollow knight is its power ups the dash, the soul burst and the downward slam as well as the dream needle these can be used in combat and not just for exploring new areas the power ups can also get you to secret bosses which is what sells hollow knight it prides itself in the art and boss designs as well as the unique exploration you can also obtain currency to shop in different towns throughout the game.
