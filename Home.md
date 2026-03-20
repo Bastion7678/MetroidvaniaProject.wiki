@@ -65,6 +65,8 @@ first line of progress that has been made was the making of my main menu i used 
 the main theme for the game is bone cave which is shown by the dark colours i have used for the walls in the image below i have used the design choice for this reason because the game is meant to be set in a dark cave with an explorer who is trying to platform his way out of the cave. The way i have referenced the games i have used as examples for this game are the design choices in colour pallete and the cave theme as castlevania has cave sections in the game and hollow knight is set in a cave kingdom. i have also included a dash which can also be seen in hollow knight. 
 
 <img width="852" height="532" alt="image" src="https://github.com/user-attachments/assets/2ab689c1-94fa-4b48-99d2-2980d0000b5f" />
+
+<img width="2484" height="7844" alt="image" src="https://github.com/user-attachments/assets/d22bb042-b1b8-4229-93e9-fd5c46ac3aae" />
       
 
 ```cs
