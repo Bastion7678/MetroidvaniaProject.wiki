@@ -20,7 +20,10 @@ my research for a metroidvania game to use for a reference and example is castle
 
 the target audience for the castlevania series was aimed at ages 16 and over video games when they were in the early stages of development due to the tech at the time being very limited to what you could make and how you would need a retro console or a computer this was one of the 2 reasons why the age group was higher for a 2D game the theme of the game is about vampires and has violence so the rating for the game was for those who were old enough to play it.
 
-the art style for castlevania was 2D pixel style this was due to the era it was made in the restrictions of the technology they had when making this game was mainly due to the computers could only make so much and 2D games is where it all started and was one of the first styles of making games. The types of colours the game used for its colour pallete included blacks reds whites and blues and yellows all very basic prime colours but these were an artistic choice as the game was based in a medieval castle 
+the art style for castlevania was 2D pixel style this was due to the era it was made in the restrictions of the technology they had when making this game was mainly due to the computers could only make so much and 2D games is where it all started and was one of the first styles of making games. The types of colours the game used for its colour pallete included blacks reds whites and blues and yellows all very basic prime colours but these were an artistic choice as the game was based in a medieval castle.
+
+<img width="1200" height="800" alt="image" src="https://github.com/user-attachments/assets/77490af2-9acf-4eea-a0d0-49d5bbce7348" />
+
 
 My research for the metroidvania genre and the development of my project:
 
