@@ -35,17 +35,10 @@ target audience:
 the target audience for my game are fans of platformers and 2D games the age range for this style of game will resonate with the ages of people between the ages of 30 to 20 due to the players in the later years having their first games being in 2D and the familiarity of the gameplay will resonate with that age group better ages younger than 30 will have experience in games as a whole and will be drawn in by the platforming aspect of the game as this style of game can be for anyone but its directed towards the main audience of people who have either grown up with this style of game or have grown up with platformer games. 
 
 asset list:
-the player 
-spikes 
-power up orb 
-the platforms 
-the end flag 
-starting flag 
-the main menu buttons 
-canvas 
-the enemies
 
 <img width="248" height="587" alt="image" src="https://github.com/user-attachments/assets/7fcdcf67-1f37-4d45-9c02-1ef097145c23" />
+
+<img width="287" height="621" alt="image" src="https://github.com/user-attachments/assets/05962406-2f75-43f5-a82a-1a008469632d" />
 
  
 timeline:
