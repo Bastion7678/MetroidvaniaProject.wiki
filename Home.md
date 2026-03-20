@@ -27,6 +27,15 @@ the art style for castlevania was 2D pixel style this was due to the era it was 
 
 <img width="1200" height="800" alt="image" src="https://github.com/user-attachments/assets/77490af2-9acf-4eea-a0d0-49d5bbce7348" />
 
+the unique selling point for the castlevania series was the powers you had where you could shoot fire and cast magic as the main character was half vampire and half human who hunted monsters which allowed magic to be a key mechanic and selling point for this series the more you progress the more magic you unlock in order to explore the castle and find dracula to slay him.
+
+my second game that is part of the metroidvania genre is hollow knight:
+
+the target audience for hollow knight ages 16 and 30 due to the difficulty of the game the games target audience is directed to people who want a challenge it also appeals to those who like the souls like games as this game is full of bosses and challenges that encourage players to try and try again and this is a very small genre of the game space in the industry the market for new games in this genre have to fight with metroid and the castlevania series as well as rain world these all are very known games in this genre of game but the amount of popular games of this genre are very limited so if the game is well designed it has a chance in the market.
+
+the unique selling point of hollow knight is its power ups the dash, the soul burst and the downward slam as well as the dream needle these can be used in combat and not just for exploring new areas the power ups can also get you to secret bosses which is what sells hollow knight it prides itself in the art and boss designs as well as the unique exploration you can also obtain currency to shop in different towns throughout the game.
+
+the art style for hollow knight is a hand drawn gothic art style this is because the developers used sketches of the characters and hand drew the animations for the game the theme of gothic is also apparent with the dark tones around the games environment 
 
 My research for the metroidvania genre and the development of my project:
 
