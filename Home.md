@@ -66,7 +66,7 @@ the main theme for the game is bone cave which is shown by the dark colours i ha
 
 <img width="852" height="532" alt="image" src="https://github.com/user-attachments/assets/2ab689c1-94fa-4b48-99d2-2980d0000b5f" />
 
-<img width="2484" height="7844" alt="image" src="https://github.com/user-attachments/assets/d22bb042-b1b8-4229-93e9-fd5c46ac3aae" />
+<img width="800" height="900" alt="image" src="https://github.com/user-attachments/assets/d22bb042-b1b8-4229-93e9-fd5c46ac3aae" />
       
 
 ```cs
